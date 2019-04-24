@@ -1,0 +1,36 @@
+### Subsystem name
+
+### Interaction aspects details
+In this sprint, our robot is able to move its vertically. That is the finger of the bot is pressing the respective keys.
+The function of pressing the keys is achieved by the usage of servo motors. The servo is adjusted to specific degree in order to move the finger in particular direction and angle.
+
+### Program
+#include<Servo.h>
+
+Servo servo1,servo2;
+
+void setup(){
+
+servo1.attach(8);
+
+servo2.attach(9);
+
+}
+void loop(){
+
+servo1.write(0);
+
+servo1.write(110);
+
+servo1.write(0);
+
+delay(1000);
+
+servo2.write(110);
+
+servo2.write(0);
+
+servo2.write(110);
+
+delay(1000);
+}
