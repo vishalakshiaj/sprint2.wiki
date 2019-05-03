@@ -1,6 +1,7 @@
-### Robot Arm
-### Fabrication plan
+### Robot Finger
 
+### Fabrication plan
+We have used servo motor which are attached to the arms. the fingers are now fixed with the servo motors.The piano is fixed infront of the setup.
 
 
 
