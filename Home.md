@@ -35,4 +35,4 @@ servo2.write(110);
 delay(1000);
 }
 ### dvjg
-![](https://user-images.githubusercontent.com/47130866/57122706-44e9a780-6d9c-11e9-91ea-52e71fda6c15.PNG")
+![](https://user-images.githubusercontent.com/47130866/57122706-44e9a780-6d9c-11e9-91ea-52e71fda6c15.PNG)
