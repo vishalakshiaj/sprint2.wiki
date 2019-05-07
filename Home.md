@@ -1,7 +1,7 @@
 ### Robot Finger
 
 ### Fabrication plan
-We have used servo motor which are attached to the arms. the fingers are now fixed with the servo motors.The piano is fixed infront of the setup.
+We have used servo motor which are attached to the arms. The fingers are now fixed with the servo motors.  We have made the fingers with acrylic sheet of 2 mm thickness. The piano is fixed infront of the setup in order to play the music.
 
 
 
@@ -21,6 +21,8 @@ servo1.attach(8);
 servo2.attach(9);
 
 }
+
+
 void loop(){
 
 servo1.write(0);
